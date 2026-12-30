@@ -1,0 +1,11 @@
+{
+  "name": "zelva-sticker-collage-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Sticker-collage Persian miniature vertical video template (Zal & Simurgh style reference)",
+  "dependencies": {
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.170.0"
+  }
+}

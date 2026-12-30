@@ -1,0 +1,22 @@
+CREDITS — «چرا سال نو از اول ژانویه شروع می‌شه؟» (YouTube Shorts / Instagram Reels, 1080x1920, 30fps)
+مدت: 58.98 ثانیه · روایت، موزیک پس‌زمینه و کاراکتر: پیوست کاربر · سبک: بسته‌ی مرجع استیکر کلاژ نگارگری ایرانی (zal_simorgh_style_reference)
+
+== تصاویر (همه از Wikimedia Commons با مجوز آزاد) ==
+- janus_herm.png  ←  File:Double herm Chiaramonti Inv1395.jpg — unknown — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Double_herm_Chiaramonti_Inv1395.jpg
+- caesar_bust.png  ←  File:Bust of Julius Caesar 2.jpg — Wilfredo Rodríguez (Wilfredor) — CC0 — https://commons.wikimedia.org/wiki/File:Bust_of_Julius_Caesar_2.jpg
+- gregory_card.jpg  ←  File:Ritratto di Gregorio XIII - Passarotti.jpg — Attributed to Bartolomeo Passarotti — Public domain — https://commons.wikimedia.org/wiki/File:Ritratto_di_Gregorio_XIII_-_Passarotti.jpg
+- calendarium_1582.jpg  ←  File:Inter gravissimas.jpg — Gregorius XIII — Public domain — https://commons.wikimedia.org/wiki/File:Inter_gravissimas.jpg
+- annunciation.jpg  ←  File:Fra Angelico - Annunciation.jpg — unknown — Public domain — https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg
+- george2_card.jpg  ←  File:George II by Thomas Hudson.jpg — Thomas Hudson — Public domain — https://commons.wikimedia.org/wiki/File:George_II_by_Thomas_Hudson.jpg
+- haftsin.jpg  ←  File:A Haft Sin table is displayed in honor of Nowruz, Monday March 20, 2023, in the East Room of the White House.jpg — The White House — Public domain — https://commons.wikimedia.org/wiki/File:A_Haft_Sin_table_is_displayed_in_honor_of_Nowruz,_Monday_March_20,_2023,_in_the_East_Room_of_the_White_House.jpg
+- fireworks.jpg  ←  File:Bratislava New Year Fireworks.jpg — Ondrejk — Public domain — https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg
+- fasti.jpg  ←  File:Fasti Antiates maiores reconstruction.png — Levaring — CC0 — https://commons.wikimedia.org/wiki/File:Fasti_Antiates_maiores_reconstruction.png
+- hogarth.jpg  ←  File:William Hogarth 028.jpg — William Hogarth — Public domain — https://commons.wikimedia.org/wiki/File:William_Hogarth_028.jpg
+- forum.jpg  ←  File:Claude Lorrain - Capriccio with ruins of the Roman Forum - Google Art Project.jpg — Claude Lorrain — Public domain — https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Capriccio_with_ruins_of_the_Roman_Forum_-_Google_Art_Project.jpg
+
+== آیکون‌ها و استیکرهای نقاشی‌شده (canvas، اصلی) ==
+- تقویم سپتامبر/ژانویه، کارت‌های ماه، خط زمان، طاق دروازه، مهرها، روزت‌ها، شکوفه‌ها، آتش‌بازی: تولیدشده با کد canvas در همین پروژه
+
+== فونت و ابزار ==
+- Vazirmatn (SIL Open Font License) — نسخه‌ی woff2 درون بسته‌ی مرجع
+- three.js r170 (MIT) · puppeteer-core + Chrome headless · FFmpeg/libx264 · faster-whisper (زمان‌بندی کلمه‌ای)
